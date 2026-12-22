@@ -1,5 +1,5 @@
 ---
-profilePhoto: ../../assets/content/lucas-headshot.jpg
+profilePhoto: ../../assets/content/Gemini_Generated_Image_aa9122d5b9e9067f-edited.jpeg
 profilePhotoAlt: Professional headshot of Lucas Silbernagel
 socialShareImage: ../../assets/content/og-image.png
 resumeFile: /lucas-silbernagel-resume-portfolio.pdf
