@@ -1,7 +1,7 @@
 ---
 title: Hi, I'm Lucas!
 images:
-  - src: ../../assets/content/lucas-headshot.jpg
+  - src: /src/assets/content/Gemini_Generated_Image_aa9122d5b9e9067f-edited-1.jpeg
     alt: Professional headshot of Lucas Silbernagel
   - src: ../../assets/content/lucas-machu-picchu.jpg
     alt: Lucas Silbernagel posing on a sunny day in front of Machu Picchu, Peru
